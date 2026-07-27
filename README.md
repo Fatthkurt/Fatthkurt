@@ -1,5 +1,3 @@
-![](banner.png)
-
 # Hello 👋, I'm Fatih  
 
 **AI & Automation Engineer @ Siemens** | B.Eng. Autonomous Vehicle Engineering TH Ingolstadt
