@@ -32,4 +32,4 @@ I build LLM systems that people actually use — retrieval pipelines, agent work
 
 [LinkedIn](https://linkedin.com/in/fatih-kurt) · fatthkurt@outlook.com
 
-📍 Ingolstadt, Germany | 🗣️ Turkish (Native) · German (C1) · English (C1)
+📍 Ingolstadt, Germany 
