@@ -1,18 +1,10 @@
 ![](banner.png)
 
-# Fatih Kurt
+# Hello 👋, I'm Fatih Kurt 
 
 **AI & Automation Engineer @ Siemens** | B.Eng. Autonomous Vehicle Engineering THI 
 
 I build LLM systems that people actually use — retrieval pipelines, agent workflows, and the unglamorous plumbing that turns a prototype into something a team depends on.
-
----
-
-### 🚀 What I'm Working On
-
-*   🧠 **Retrieval over technical documentation (Siemens):** Built and deployed a RAG system over a department's standards corpus (~500 documents). Handled ingestion, chunking, retrieval (Chroma), and answer generation via an internal LLM API. Now used by ~40 engineers to replace manual PDF searches.
-*   📦 **[rag-rfc-standards](https://github.com/Fatthkurt/rag-rfc-standards):** The public version of that problem. RAG over IETF RFCs using ChromaDB, cross-encoder reranking, cited answers, FastAPI, and CLI.
-*   🏨 **AI Concierge for Boutique Hotels (Side Project):** Multilingual assistant built on n8n with multi-tier LLM routing to keep inference costs sane.
 
 ---
 
