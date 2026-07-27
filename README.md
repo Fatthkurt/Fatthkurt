@@ -10,7 +10,7 @@ I build LLM systems that people actually use — retrieval pipelines, agent work
 
 | Company | Focus |
 |---|---|
-| **Siemens** | RAG systems, LLM-based email classification & meeting summarizer, Power Automate workflows |
+| **Siemens AG** | RAG systems, LLM-based email classification & meeting summarizer, Power Automate workflows |
 | **BMW Group** | Data pipelines on AWS + Snowflake, KPI dashboards for ~150 users |
 | **Continental** | Embedded C/C++ and Yocto Linux for head-up display systems |
 | **Magna** | Python test automation for safety-relevant vehicle functions |
