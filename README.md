@@ -1,6 +1,6 @@
 # Hello 👋, I'm Fatih  
 
-**AI & Automation Engineer @ Siemens** | B.Eng. Autonomous Vehicle Engineering TH Ingolstadt
+**AI & Automation Engineer @ Siemens** | B.Eng. AVE, TH Ingolstadt
 
 I build LLM systems that people actually use — retrieval pipelines, agent workflows, and the unglamorous plumbing that turns a prototype into something a team depends on.
 
